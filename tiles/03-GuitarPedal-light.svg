@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="gh-light" width="460" height="77" viewBox="460 36 460 77" fill="none"><style>
+    .gh-light text { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif; font-size:12px }
+    .gh-light .bg { fill:#ffffff }
+    .gh-light .fg { fill:#1f2328 }
+    .gh-light .muted { fill:#59636e }
+    .gh-light .link { fill:#0969da }
+    .gh-light .box { fill:#ffffff; stroke:#d1d9e0 }
+    .gh-light .rule { stroke:#d1d9e0 }
+    .gh-light .h2 { font-size:16px }
+    .gh-light .t14 { font-size:14px }
+    .gh-light .b { font-weight:600 }
+    .gh-light .m { font-weight:500 }
+    .gh-light .mid { text-anchor:middle }
+    .gh-light .end { text-anchor:end }
+    .gh-light .u { text-decoration:underline }
+    .gh-light .ring { stroke:rgba(31,35,40,.15) }
+    .gh-light .lang { fill:#555; stroke:#4d4e4e }
+    .gh-light .l0 { fill:#eff2f5; stroke:#e5e8eb }
+    .gh-light .l1 { fill:#aceebb; stroke:#a5e4b4 }
+    .gh-light .l2 { fill:#4ac26b; stroke:#48ba68 }
+    .gh-light .l3 { fill:#2da44e; stroke:#2c9e4c }
+    .gh-light .l4 { fill:#116329; stroke:#126029 }
+    .gh-light .year rect { fill:#ffffff }
+    .gh-light .year text { fill:#59636e }
+    .gh-light .year.selected rect { fill:#0969da }
+    .gh-light .year.selected text { fill:#fff }
+    .gh-light .axis { stroke:#116329; stroke-width:2; stroke-linecap:round }
+    .gh-light .blob { stroke:#40c463; stroke-width:7; stroke-linecap:round; opacity:.5 }
+    .gh-light .point { fill:#fff; stroke:#116329; stroke-width:2 }
+    .gh-light .timeline { fill:rgba(209,217,224,.7) }
+    .gh-light .badge { fill:#f6f8fa; stroke:#ffffff; stroke-width:2 }
+    .gh-light .bar { fill:#216e39 }
+  </style><defs><symbol id="icon-repo" viewBox="0 0 16 16"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" /></symbol></defs><rect id="background" class="bg" width="920" height="1208" /><g id="pinned"><g id="repo-GuitarPedal" class="repo" transform="translate(468 44)"><rect class="box card" x=".5" y=".5" width="439" height="106" rx="5.5" /><use class="icon muted" href="#icon-repo" x="17" y="21" width="16" height="16" /><text class="t14 b link repo-name" x="40.6" y="33">GuitarPedal</text><g class="label" transform="translate(131 18)"><rect class="box" x=".5" y=".5" width="47" height="19.8" rx="9.9" /><text class="m mid muted" x="24" y="15">Public</text></g><text class="muted repo-description" x="17" y="59">Linus learns analog circuits</text><text class="muted" x="32" y="85">C</text><g class="stars"><text class="muted" x="78" y="85">2.6k</text></g><g class="forks"><text class="muted" x="140" y="85">148</text></g></g></g><g id="contributions"><path class="rule" d="M13 629.5h745" /></g><g id="activity-overview"><path class="rule" d="M385.5 693v235" /><g id="activity-graph" transform="translate(580 819)"><path class="blob" d="M0 0H-82.4" /><path class="axis" d="M-86.4 0H86.4" /><path class="axis" d="M0-86.4V86.4" /></g></g><g id="contribution-activity"><path class="rule" d="M128 1030.5h631" /><g id="activity-commits" class="timeline-item"><path class="timeline" d="M28 1047h2v88h-2z" /></g></g></svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="gh-dark" width="67" height="46" viewBox="0 113 67 46" fill="none"><style>
+    .gh-dark text { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif; font-size:12px }
+    .gh-dark .bg { fill:#0d1117 }
+    .gh-dark .fg { fill:#f0f6fc }
+    .gh-dark .muted { fill:#9198a1 }
+    .gh-dark .link { fill:#4493f8 }
+    .gh-dark .box { fill:#0d1117; stroke:#3d444d }
+    .gh-dark .rule { stroke:#3d444d }
+    .gh-dark .h2 { font-size:16px }
+    .gh-dark .t14 { font-size:14px }
+    .gh-dark .b { font-weight:600 }
+    .gh-dark .m { font-weight:500 }
+    .gh-dark .mid { text-anchor:middle }
+    .gh-dark .end { text-anchor:end }
+    .gh-dark .u { text-decoration:underline }
+    .gh-dark .ring { stroke:rgba(255,255,255,.15) }
+    .gh-dark .lang { fill:#555; stroke:#6f6f6f }
+    .gh-dark .l0 { fill:#151b23; stroke:#141a22 }
+    .gh-dark .l1 { fill:#033a16; stroke:#033715 }
+    .gh-dark .l2 { fill:#196c2e; stroke:#18672c }
+    .gh-dark .l3 { fill:#2ea043; stroke:#2c9840 }
+    .gh-dark .l4 { fill:#56d364; stroke:#52c95f }
+    .gh-dark .year rect { fill:#0d1117 }
+    .gh-dark .year text { fill:#9198a1 }
+    .gh-dark .year.selected rect { fill:#1f6feb }
+    .gh-dark .year.selected text { fill:#fff }
+    .gh-dark .axis { stroke:#56d364; stroke-width:2; stroke-linecap:round }
+    .gh-dark .blob { stroke:#40c463; stroke-width:7; stroke-linecap:round; opacity:.5 }
+    .gh-dark .point { fill:#fff; stroke:#56d364; stroke-width:2 }
+    .gh-dark .timeline { fill:rgba(61,68,77,.7) }
+    .gh-dark .badge { fill:#212830; stroke:#0d1117; stroke-width:2 }
+    .gh-dark .bar { fill:#216e39 }
+  </style><defs></defs><rect id="background" class="bg" width="920" height="1208" /><g id="pinned"><g id="repo-linux" class="repo" transform="translate(12 44)"><rect class="box card" x=".5" y=".5" width="439" height="106" rx="5.5" /><circle class="lang" cx="23" cy="80" r="5.5" /><text class="muted" x="32" y="85">C</text></g></g><g id="contributions"><path class="rule" d="M13 629.5h745" /></g><g id="activity-overview"><path class="rule" d="M385.5 693v235" /><g id="activity-graph" transform="translate(580 819)"><path class="blob" d="M0 0H-82.4" /><path class="axis" d="M-86.4 0H86.4" /><path class="axis" d="M0-86.4V86.4" /></g></g><g id="contribution-activity"><path class="rule" d="M128 1030.5h631" /><g id="activity-commits" class="timeline-item"><path class="timeline" d="M28 1047h2v88h-2z" /></g></g></svg>
