@@ -34,35 +34,58 @@
     text { text-rendering:geometricPrecision }
     .mono { font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace }
     .days { stroke-width:2; stroke-linejoin:round }
-    /* stand still, then dive into the inner copy; it lands exactly where the outer one began */
-    .dive { transform-origin:460px 100px; animation:dive 6s linear infinite }
+    /* fall into the inner copy; it lands exactly where the outer one began, so the loop never stops */
+    .dive { transform-origin:460px 100px; animation:dive 5s linear infinite }
     @media (prefers-reduced-motion:reduce) { .dive { animation:none } }
     @keyframes dive {
-      0% { transform:scale(1) }
-      50.000% { transform:scale(1.00000) }
-      52.083% { transform:scale(1.00062) }
-      54.167% { transform:scale(1.00467) }
-      56.250% { transform:scale(1.01482) }
-      58.333% { transform:scale(1.03306) }
-      60.417% { transform:scale(1.06090) }
-      62.500% { transform:scale(1.09949) }
-      64.583% { transform:scale(1.14969) }
-      66.667% { transform:scale(1.21204) }
-      68.750% { transform:scale(1.28681) }
-      70.833% { transform:scale(1.37383) }
-      72.917% { transform:scale(1.47240) }
-      75.000% { transform:scale(1.58114) }
-      77.083% { transform:scale(1.69791) }
-      79.167% { transform:scale(1.81973) }
-      81.250% { transform:scale(1.94278) }
-      83.333% { transform:scale(2.06263) }
-      85.417% { transform:scale(2.17451) }
-      87.500% { transform:scale(2.27377) }
-      89.583% { transform:scale(2.35649) }
-      91.667% { transform:scale(2.42000) }
-      93.750% { transform:scale(2.46350) }
-      95.833% { transform:scale(2.48837) }
-      97.917% { transform:scale(2.49845) }
+      0.000% { transform:scale(1.00000) }
+      2.083% { transform:scale(1.01927) }
+      4.167% { transform:scale(1.03892) }
+      6.250% { transform:scale(1.05894) }
+      8.333% { transform:scale(1.07935) }
+      10.417% { transform:scale(1.10015) }
+      12.500% { transform:scale(1.12135) }
+      14.583% { transform:scale(1.14296) }
+      16.667% { transform:scale(1.16499) }
+      18.750% { transform:scale(1.18745) }
+      20.833% { transform:scale(1.21033) }
+      22.917% { transform:scale(1.23366) }
+      25.000% { transform:scale(1.25743) }
+      27.083% { transform:scale(1.28167) }
+      29.167% { transform:scale(1.30637) }
+      31.250% { transform:scale(1.33155) }
+      33.333% { transform:scale(1.35721) }
+      35.417% { transform:scale(1.38337) }
+      37.500% { transform:scale(1.41003) }
+      39.583% { transform:scale(1.43720) }
+      41.667% { transform:scale(1.46490) }
+      43.750% { transform:scale(1.49313) }
+      45.833% { transform:scale(1.52191) }
+      47.917% { transform:scale(1.55124) }
+      50.000% { transform:scale(1.58114) }
+      52.083% { transform:scale(1.61161) }
+      54.167% { transform:scale(1.64267) }
+      56.250% { transform:scale(1.67433) }
+      58.333% { transform:scale(1.70660) }
+      60.417% { transform:scale(1.73949) }
+      62.500% { transform:scale(1.77302) }
+      64.583% { transform:scale(1.80719) }
+      66.667% { transform:scale(1.84202) }
+      68.750% { transform:scale(1.87752) }
+      70.833% { transform:scale(1.91370) }
+      72.917% { transform:scale(1.95058) }
+      75.000% { transform:scale(1.98818) }
+      77.083% { transform:scale(2.02649) }
+      79.167% { transform:scale(2.06555) }
+      81.250% { transform:scale(2.10536) }
+      83.333% { transform:scale(2.14594) }
+      85.417% { transform:scale(2.18729) }
+      87.500% { transform:scale(2.22945) }
+      89.583% { transform:scale(2.27242) }
+      91.667% { transform:scale(2.31621) }
+      93.750% { transform:scale(2.36085) }
+      95.833% { transform:scale(2.40635) }
+      97.917% { transform:scale(2.45273) }
       100.000% { transform:scale(2.50000) }
     }
     .l0.days { stroke:#151b23 }
