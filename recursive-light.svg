@@ -35,7 +35,7 @@
     .mono { font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace }
     .days { stroke-width:2; stroke-linejoin:round }
     /* fall into the inner copy; it lands exactly where the outer one began, so the loop never stops */
-    .dive { transform-origin:460px 100px; animation:dive 5s linear infinite }
+    .dive { transform-origin:460px 100px; animation:dive 1.67s linear infinite }
     @media (prefers-reduced-motion:reduce) { .dive { animation:none } }
     @keyframes dive {
       0.000% { transform:scale(1.00000) }
