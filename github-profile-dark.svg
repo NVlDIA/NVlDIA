@@ -1,0 +1,715 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="gh-dark" width="920" height="1208" viewBox="0 0 920 1208" fill="none" role="img" aria-label="GitHub profile">
+  <style>
+    .gh-dark text { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif; font-size:12px }
+    .gh-dark .bg { fill:#0d1117 }
+    .gh-dark .fg { fill:#f0f6fc }
+    .gh-dark .muted { fill:#9198a1 }
+    .gh-dark .link { fill:#4493f8 }
+    .gh-dark .box { fill:#0d1117; stroke:#3d444d }
+    .gh-dark .rule { stroke:#3d444d }
+    .gh-dark .h2 { font-size:16px }
+    .gh-dark .t14 { font-size:14px }
+    .gh-dark .b { font-weight:600 }
+    .gh-dark .m { font-weight:500 }
+    .gh-dark .mid { text-anchor:middle }
+    .gh-dark .end { text-anchor:end }
+    .gh-dark .u { text-decoration:underline }
+    .gh-dark .ring { stroke:rgba(255,255,255,.15) }
+    .gh-dark .lang { fill:#555; stroke:#6f6f6f }
+    .gh-dark .l0 { fill:#151b23; stroke:#141a22 }
+    .gh-dark .l1 { fill:#033a16; stroke:#033715 }
+    .gh-dark .l2 { fill:#196c2e; stroke:#18672c }
+    .gh-dark .l3 { fill:#2ea043; stroke:#2c9840 }
+    .gh-dark .l4 { fill:#56d364; stroke:#52c95f }
+    .gh-dark .year rect { fill:#0d1117 }
+    .gh-dark .year text { fill:#9198a1 }
+    .gh-dark .year.selected rect { fill:#1f6feb }
+    .gh-dark .year.selected text { fill:#fff }
+    .gh-dark .axis { stroke:#56d364; stroke-width:2; stroke-linecap:round }
+    .gh-dark .blob { stroke:#40c463; stroke-width:7; stroke-linecap:round; opacity:.5 }
+    .gh-dark .point { fill:#fff; stroke:#56d364; stroke-width:2 }
+    .gh-dark .timeline { fill:rgba(61,68,77,.7) }
+    .gh-dark .badge { fill:#212830; stroke:#0d1117; stroke-width:2 }
+    .gh-dark .bar { fill:#216e39 }
+  </style>
+  <defs>
+    <symbol id="icon-repo" viewBox="0 0 16 16"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 16 16"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/></symbol>
+    <symbol id="icon-repo-forked" viewBox="0 0 16 16"><path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/></symbol>
+    <symbol id="icon-repo-push" viewBox="0 0 16 16"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0V1.5h-8a1 1 0 0 0-1 1v6.708A2.493 2.493 0 0 1 4.5 9h2.25a.75.75 0 0 1 0 1.5H4.5a1 1 0 0 0 0 2h4.75a.75.75 0 0 1 0 1.5H4.5A2.5 2.5 0 0 1 2 11.5Zm12.23 7.79h-.001l-1.224-1.224v6.184a.75.75 0 0 1-1.5 0V9.066L10.28 10.29a.75.75 0 0 1-1.06-1.061l2.505-2.504a.75.75 0 0 1 1.06 0L15.29 9.23a.751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018Z"/></symbol>
+    <symbol id="icon-fold" viewBox="0 0 16 16"><path d="M10.896 2H8.75V.75a.75.75 0 0 0-1.5 0V2H5.104a.25.25 0 0 0-.177.427l2.896 2.896a.25.25 0 0 0 .354 0l2.896-2.896A.25.25 0 0 0 10.896 2ZM8.75 15.25a.75.75 0 0 1-1.5 0V14H5.104a.25.25 0 0 1-.177-.427l2.896-2.896a.25.25 0 0 1 .354 0l2.896 2.896a.25.25 0 0 1-.177.427H8.75v1.25Zm-6.5-6.5a.75.75 0 0 0 0-1.5h-.5a.75.75 0 0 0 0 1.5h.5ZM6 8a.75.75 0 0 1-.75.75h-.5a.75.75 0 0 1 0-1.5h.5A.75.75 0 0 1 6 8Zm2.25.75a.75.75 0 0 0 0-1.5h-.5a.75.75 0 0 0 0 1.5h.5ZM12 8a.75.75 0 0 1-.75.75h-.5a.75.75 0 0 1 0-1.5h.5A.75.75 0 0 1 12 8Zm2.25.75a.75.75 0 0 0 0-1.5h-.5a.75.75 0 0 0 0 1.5h.5Z"/></symbol>
+    <clipPath id="avatar-clip"><rect x="5" y="6" width="20" height="20" rx="6"/></clipPath>
+  </defs>
+
+  <rect id="background" class="bg" width="920" height="1208"/>
+
+  <!-- Pinned repositories -->
+  <g id="pinned">
+    <text class="h2 fg" x="12" y="30">Pinned</text>
+    <g id="repo-linux" class="repo" transform="translate(12 44)">
+      <rect class="box card" x=".5" y=".5" width="439" height="106" rx="5.5"/>
+      <use class="icon muted" href="#icon-repo" x="17" y="21" width="16" height="16"/>
+      <text class="t14 b link repo-name" x="40.6" y="33">linux</text>
+      <g class="label" transform="translate(83 18)"><rect class="box" x=".5" y=".5" width="47" height="19.8" rx="9.9"/><text class="m mid muted" x="24" y="15">Public</text></g>
+      <text class="muted repo-description" x="17" y="59">Linux kernel source tree</text>
+      <circle class="lang" cx="23" cy="80" r="5.5"/>
+      <text class="muted" x="32" y="85">C</text>
+      <g class="stars">
+        <use class="icon muted" href="#icon-star" x="59" y="73" width="16" height="16"/>
+        <text class="muted" x="78" y="85">258k</text>
+      </g>
+      <g class="forks">
+        <use class="icon muted" href="#icon-repo-forked" x="124" y="73" width="16" height="16"/>
+        <text class="muted" x="143" y="85">66.9k</text>
+      </g>
+    </g>
+    <g id="repo-GuitarPedal" class="repo" transform="translate(468 44)">
+      <rect class="box card" x=".5" y=".5" width="439" height="106" rx="5.5"/>
+      <use class="icon muted" href="#icon-repo" x="17" y="21" width="16" height="16"/>
+      <text class="t14 b link repo-name" x="40.6" y="33">GuitarPedal</text>
+      <g class="label" transform="translate(131 18)"><rect class="box" x=".5" y=".5" width="47" height="19.8" rx="9.9"/><text class="m mid muted" x="24" y="15">Public</text></g>
+      <text class="muted repo-description" x="17" y="59">Linus learns analog circuits</text>
+      <circle class="lang" cx="23" cy="80" r="5.5"/>
+      <text class="muted" x="32" y="85">C</text>
+      <g class="stars">
+        <use class="icon muted" href="#icon-star" x="59" y="73" width="16" height="16"/>
+        <text class="muted" x="78" y="85">2.6k</text>
+      </g>
+      <g class="forks">
+        <use class="icon muted" href="#icon-repo-forked" x="120" y="73" width="16" height="16"/>
+        <text class="muted" x="140" y="85">148</text>
+      </g>
+    </g>
+    <g id="repo-uemacs" class="repo" transform="translate(12 167)">
+      <rect class="box card" x=".5" y=".5" width="439" height="106" rx="5.5"/>
+      <use class="icon muted" href="#icon-repo" x="17" y="21" width="16" height="16"/>
+      <text class="t14 b link repo-name" x="40.6" y="33">uemacs</text>
+      <g class="label" transform="translate(102 18)"><rect class="box" x=".5" y=".5" width="47" height="19.8" rx="9.9"/><text class="m mid muted" x="24" y="15">Public</text></g>
+      <text class="muted repo-description" x="17" y="59">Random version of microemacs with my private modificatons</text>
+      <circle class="lang" cx="23" cy="80" r="5.5"/>
+      <text class="muted" x="32" y="85">C</text>
+      <g class="stars">
+        <use class="icon muted" href="#icon-star" x="59" y="73" width="16" height="16"/>
+        <text class="muted" x="78" y="85">2.2k</text>
+      </g>
+      <g class="forks">
+        <use class="icon muted" href="#icon-repo-forked" x="120" y="73" width="16" height="16"/>
+        <text class="muted" x="140" y="85">336</text>
+      </g>
+    </g>
+    <g id="repo-AudioNoise" class="repo" transform="translate(468 167)">
+      <rect class="box card" x=".5" y=".5" width="439" height="106" rx="5.5"/>
+      <use class="icon muted" href="#icon-repo" x="17" y="21" width="16" height="16"/>
+      <text class="t14 b link repo-name" x="40.6" y="33">AudioNoise</text>
+      <g class="label" transform="translate(129 18)"><rect class="box" x=".5" y=".5" width="47" height="19.8" rx="9.9"/><text class="m mid muted" x="24" y="15">Public</text></g>
+      <text class="muted repo-description" x="17" y="59">Random digital audio effects</text>
+      <circle class="lang" cx="23" cy="80" r="5.5"/>
+      <text class="muted" x="32" y="85">C</text>
+      <g class="stars">
+        <use class="icon muted" href="#icon-star" x="59" y="73" width="16" height="16"/>
+        <text class="muted" x="78" y="85">4.6k</text>
+      </g>
+      <g class="forks">
+        <use class="icon muted" href="#icon-repo-forked" x="120" y="73" width="16" height="16"/>
+        <text class="muted" x="140" y="85">233</text>
+      </g>
+    </g>
+    <g id="repo-HunspellColorize" class="repo" transform="translate(12 290)">
+      <rect class="box card" x=".5" y=".5" width="439" height="106" rx="5.5"/>
+      <use class="icon muted" href="#icon-repo" x="17" y="21" width="16" height="16"/>
+      <text class="t14 b link repo-name" x="40.6" y="33">HunspellColorize</text>
+      <g class="label" transform="translate(166 18)"><rect class="box" x=".5" y=".5" width="47" height="19.8" rx="9.9"/><text class="m mid muted" x="24" y="15">Public</text></g>
+      <text class="muted repo-description" x="17" y="59">Wrapper around 'less' to colorize spelling mistakes using Hunspell</text>
+      <circle class="lang" cx="23" cy="80" r="5.5"/>
+      <text class="muted" x="32" y="85">C</text>
+      <g class="stars">
+        <use class="icon muted" href="#icon-star" x="59" y="73" width="16" height="16"/>
+        <text class="muted" x="78" y="85">412</text>
+      </g>
+      <g class="forks">
+        <use class="icon muted" href="#icon-repo-forked" x="118" y="73" width="16" height="16"/>
+        <text class="muted" x="137" y="85">24</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Contribution calendar -->
+  <g id="contributions">
+    <text class="h2 fg" x="12" y="455">4,086 contributions in the last year</text>
+    <rect class="box" x="12.5" y="469.5" width="746" height="475" rx="5.5"/>
+    <path class="rule" d="M13 629.5h745"/>
+    <g id="calendar" transform="translate(58 504)">
+      <g class="months">
+        <text class="fg" x="0" y="-6">Jan</text>
+        <text class="fg" x="52" y="-6">Feb</text>
+        <text class="fg" x="104" y="-6">Mar</text>
+        <text class="fg" x="169" y="-6">Apr</text>
+        <text class="fg" x="221" y="-6">May</text>
+        <text class="fg" x="286" y="-6">Jun</text>
+        <text class="fg" x="338" y="-6">Jul</text>
+        <text class="fg" x="390" y="-6">Aug</text>
+        <text class="fg" x="455" y="-6">Sep</text>
+        <text class="fg" x="507" y="-6">Oct</text>
+        <text class="fg" x="559" y="-6">Nov</text>
+        <text class="fg" x="624" y="-6">Dec</text>
+      </g>
+      <g class="weekdays">
+        <text class="fg" x="-31" y="21">Mon</text>
+        <text class="fg" x="-31" y="47">Wed</text>
+        <text class="fg" x="-31" y="73">Fri</text>
+      </g>
+      <g class="week" transform="translate(0 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2025-12-28" data-count="10"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2025-12-29" data-count="3"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2025-12-30" data-count="4"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2025-12-31" data-count="6"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-01-01" data-count="4"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-01-02" data-count="16"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-01-03" data-count="3"/>
+      </g>
+      <g class="week" transform="translate(13 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-01-04" data-count="7"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-01-05" data-count="3"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-01-06" data-count="2"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-01-07" data-count="11"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-01-08" data-count="11"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-01-09" data-count="15"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-01-10" data-count="4"/>
+      </g>
+      <g class="week" transform="translate(26 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-01-11" data-count="7"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-01-12" data-count="3"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-01-13" data-count="12"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-01-14" data-count="5"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-01-15" data-count="7"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-01-16" data-count="14"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-01-17" data-count="10"/>
+      </g>
+      <g class="week" transform="translate(39 0)">
+        <rect class="day l2" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-01-18" data-count="26"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-01-19" data-count="10"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-01-20" data-count="9"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-01-21" data-count="13"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-01-22" data-count="5"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-01-23" data-count="17"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-01-24" data-count="10"/>
+      </g>
+      <g class="week" transform="translate(52 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-01-25" data-count="12"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-01-26" data-count="2"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-01-27" data-count="1"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-01-28" data-count="1"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-01-29" data-count="6"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-01-30" data-count="7"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-01-31" data-count="4"/>
+      </g>
+      <g class="week" transform="translate(65 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-02-01" data-count="6"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-02-02" data-count="2"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-02-03" data-count="3"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-02-04" data-count="5"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-02-05" data-count="6"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-02-06" data-count="10"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-02-07" data-count="5"/>
+      </g>
+      <g class="week" transform="translate(78 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-02-08" data-count="2"/>
+        <rect class="day l4" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-02-09" data-count="47"/>
+        <rect class="day l4" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-02-10" data-count="45"/>
+        <rect class="day l2" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-02-11" data-count="28"/>
+        <rect class="day l2" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-02-12" data-count="25"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-02-13" data-count="9"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-02-14" data-count="9"/>
+      </g>
+      <g class="week" transform="translate(91 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-02-15" data-count="7"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-02-16" data-count="10"/>
+        <rect class="day l2" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-02-17" data-count="15"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-02-18" data-count="8"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-02-19" data-count="2"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-02-20" data-count="21"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-02-21" data-count="13"/>
+      </g>
+      <g class="week" transform="translate(104 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-02-22" data-count="6"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-02-23" data-count="2"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-02-24" data-count="2"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-02-25" data-count="3"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-02-26" data-count="10"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-02-27" data-count="11"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-02-28" data-count="6"/>
+      </g>
+      <g class="week" transform="translate(117 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-03-01" data-count="10"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-03-02" data-count="1"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-03-03" data-count="3"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-03-04" data-count="5"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-03-05" data-count="5"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-03-06" data-count="19"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-03-07" data-count="12"/>
+      </g>
+      <g class="week" transform="translate(130 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-03-08" data-count="3"/>
+        <rect class="day l0" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-03-09" data-count="0"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-03-10" data-count="2"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-03-11" data-count="2"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-03-12" data-count="6"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-03-13" data-count="16"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-03-14" data-count="6"/>
+      </g>
+      <g class="week" transform="translate(143 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-03-15" data-count="11"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-03-16" data-count="2"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-03-17" data-count="3"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-03-18" data-count="5"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-03-19" data-count="5"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-03-20" data-count="15"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-03-21" data-count="4"/>
+      </g>
+      <g class="week" transform="translate(156 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-03-22" data-count="9"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-03-23" data-count="1"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-03-24" data-count="6"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-03-25" data-count="4"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-03-26" data-count="8"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-03-27" data-count="18"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-03-28" data-count="4"/>
+      </g>
+      <g class="week" transform="translate(169 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-03-29" data-count="13"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-03-30" data-count="5"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-03-31" data-count="4"/>
+        <rect class="day l0" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-04-01" data-count="0"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-04-02" data-count="9"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-04-03" data-count="11"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-04-04" data-count="1"/>
+      </g>
+      <g class="week" transform="translate(182 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-04-05" data-count="11"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-04-06" data-count="1"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-04-07" data-count="3"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-04-08" data-count="2"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-04-09" data-count="9"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-04-10" data-count="6"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-04-11" data-count="7"/>
+      </g>
+      <g class="week" transform="translate(195 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-04-12" data-count="8"/>
+        <rect class="day l3" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-04-13" data-count="41"/>
+        <rect class="day l3" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-04-14" data-count="41"/>
+        <rect class="day l3" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-04-15" data-count="37"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-04-16" data-count="13"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-04-17" data-count="27"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-04-18" data-count="7"/>
+      </g>
+      <g class="week" transform="translate(208 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-04-19" data-count="6"/>
+        <rect class="day l2" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-04-20" data-count="16"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-04-21" data-count="11"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-04-22" data-count="9"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-04-23" data-count="10"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-04-24" data-count="24"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-04-25" data-count="6"/>
+      </g>
+      <g class="week" transform="translate(221 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-04-26" data-count="3"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-04-27" data-count="7"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-04-28" data-count="1"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-04-29" data-count="2"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-04-30" data-count="6"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-05-01" data-count="11"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-05-02" data-count="2"/>
+      </g>
+      <g class="week" transform="translate(234 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-05-03" data-count="6"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-05-04" data-count="2"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-05-05" data-count="8"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-05-06" data-count="4"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-05-07" data-count="6"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-05-08" data-count="13"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-05-09" data-count="8"/>
+      </g>
+      <g class="week" transform="translate(247 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-05-10" data-count="3"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-05-11" data-count="1"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-05-12" data-count="1"/>
+        <rect class="day l2" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-05-13" data-count="16"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-05-14" data-count="4"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-05-15" data-count="22"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-05-16" data-count="2"/>
+      </g>
+      <g class="week" transform="translate(260 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-05-17" data-count="9"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-05-18" data-count="3"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-05-19" data-count="6"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-05-20" data-count="2"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-05-21" data-count="6"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-05-22" data-count="26"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-05-23" data-count="11"/>
+      </g>
+      <g class="week" transform="translate(273 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-05-24" data-count="10"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-05-25" data-count="3"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-05-26" data-count="3"/>
+        <rect class="day l0" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-05-27" data-count="0"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-05-28" data-count="9"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-05-29" data-count="16"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-05-30" data-count="10"/>
+      </g>
+      <g class="week" transform="translate(286 0)">
+        <rect class="day l2" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-05-31" data-count="20"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-06-01" data-count="13"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-06-02" data-count="8"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-06-03" data-count="3"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-06-04" data-count="4"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-06-05" data-count="12"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-06-06" data-count="13"/>
+      </g>
+      <g class="week" transform="translate(299 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-06-07" data-count="9"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-06-08" data-count="6"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-06-09" data-count="13"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-06-10" data-count="8"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-06-11" data-count="12"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-06-12" data-count="13"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-06-13" data-count="3"/>
+      </g>
+      <g class="week" transform="translate(312 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-06-14" data-count="2"/>
+        <rect class="day l4" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-06-15" data-count="46"/>
+        <rect class="day l4" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-06-16" data-count="46"/>
+        <rect class="day l2" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-06-17" data-count="26"/>
+        <rect class="day l2" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-06-18" data-count="20"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-06-19" data-count="11"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-06-20" data-count="7"/>
+      </g>
+      <g class="week" transform="translate(325 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-06-21" data-count="8"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-06-22" data-count="11"/>
+        <rect class="day l2" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-06-23" data-count="22"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-06-24" data-count="11"/>
+        <rect class="day l2" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-06-25" data-count="16"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-06-26" data-count="16"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-06-27" data-count="6"/>
+      </g>
+      <g class="week" transform="translate(338 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-06-28" data-count="3"/>
+        <rect class="day l0" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-06-29" data-count="0"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-06-30" data-count="1"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-07-01" data-count="1"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-07-02" data-count="7"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-07-03" data-count="9"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-07-04" data-count="2"/>
+      </g>
+      <g class="week" transform="translate(351 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-07-05" data-count="7"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-07-06" data-count="1"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-07-07" data-count="1"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-07-08" data-count="1"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-07-09" data-count="2"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-07-10" data-count="11"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-07-11" data-count="7"/>
+      </g>
+      <g class="week" transform="translate(364 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-07-12" data-count="9"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-07-13" data-count="6"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-07-14" data-count="3"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-07-15" data-count="2"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-07-16" data-count="7"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-07-17" data-count="11"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-07-18" data-count="4"/>
+      </g>
+      <g class="week" transform="translate(377 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-07-19" data-count="7"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-07-20" data-count="3"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-07-21" data-count="7"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-07-22" data-count="9"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-07-23" data-count="5"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-07-24" data-count="19"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-07-25" data-count="6"/>
+      </g>
+      <g class="week" transform="translate(390 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-07-26" data-count="13"/>
+        <rect class="day l2" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-07-27" data-count="26"/>
+        <rect class="day l2" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-07-28" data-count="20"/>
+        <rect class="day l3" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-07-29" data-count="29"/>
+        <rect class="day l3" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-07-30" data-count="40"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-07-31" data-count="17"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-08-01" data-count="13"/>
+      </g>
+      <g class="week" transform="translate(403 0)">
+        <rect class="day l3" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-08-02" data-count="35"/>
+        <rect class="day l4" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-08-03" data-count="65"/>
+        <rect class="day l4" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-08-04" data-count="54"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-08-05" data-count="9"/>
+        <rect class="day l2" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-08-06" data-count="17"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-08-07" data-count="9"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-08-08" data-count="10"/>
+      </g>
+      <g class="week" transform="translate(416 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-08-09" data-count="11"/>
+        <rect class="day l3" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-08-10" data-count="32"/>
+        <rect class="day l2" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-08-11" data-count="23"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-08-12" data-count="6"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-08-13" data-count="9"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-08-14" data-count="17"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-08-15" data-count="5"/>
+      </g>
+      <g class="week" transform="translate(429 0)">
+        <rect class="day l2" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-08-16" data-count="15"/>
+        <rect class="day l2" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-08-17" data-count="25"/>
+        <rect class="day l4" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-08-18" data-count="46"/>
+        <rect class="day l3" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-08-19" data-count="35"/>
+        <rect class="day l3" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-08-20" data-count="32"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-08-21" data-count="13"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-08-22" data-count="9"/>
+      </g>
+      <g class="week" transform="translate(442 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-08-23" data-count="12"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-08-24" data-count="12"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-08-25" data-count="12"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-08-26" data-count="10"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-08-27" data-count="10"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-08-28" data-count="14"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-08-29" data-count="2"/>
+      </g>
+      <g class="week" transform="translate(455 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-08-30" data-count="10"/>
+        <rect class="day l2" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-08-31" data-count="24"/>
+        <rect class="day l2" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-09-01" data-count="18"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-09-02" data-count="2"/>
+        <rect class="day l2" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-09-03" data-count="25"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-09-04" data-count="10"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-09-05" data-count="6"/>
+      </g>
+      <g class="week" transform="translate(468 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-09-06" data-count="10"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-09-07" data-count="9"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-09-08" data-count="4"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-09-09" data-count="6"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-09-10" data-count="10"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-09-11" data-count="11"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-09-12" data-count="9"/>
+      </g>
+      <g class="week" transform="translate(481 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-09-13" data-count="13"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-09-14" data-count="6"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-09-15" data-count="5"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-09-16" data-count="2"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-09-17" data-count="6"/>
+        <rect class="day l3" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-09-18" data-count="42"/>
+        <rect class="day l2" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-09-19" data-count="22"/>
+      </g>
+      <g class="week" transform="translate(494 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-09-20" data-count="14"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-09-21" data-count="1"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-09-22" data-count="14"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-09-23" data-count="9"/>
+        <rect class="day l3" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-09-24" data-count="42"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-09-25" data-count="22"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-09-26" data-count="8"/>
+      </g>
+      <g class="week" transform="translate(507 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-09-27" data-count="10"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-09-28" data-count="11"/>
+        <rect class="day l2" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-09-29" data-count="23"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-09-30" data-count="9"/>
+        <rect class="day l2" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-10-01" data-count="15"/>
+        <rect class="day l3" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-10-02" data-count="36"/>
+        <rect class="day l3" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-10-03" data-count="33"/>
+      </g>
+      <g class="week" transform="translate(520 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-10-04" data-count="13"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-10-05" data-count="9"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-10-06" data-count="6"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-10-07" data-count="5"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-10-08" data-count="7"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-10-09" data-count="3"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-10-10" data-count="10"/>
+      </g>
+      <g class="week" transform="translate(533 0)">
+        <rect class="day l2" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-10-11" data-count="26"/>
+        <rect class="day l0" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-10-12" data-count="0"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-10-13" data-count="5"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-10-14" data-count="4"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-10-15" data-count="6"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-10-16" data-count="10"/>
+        <rect class="day l0" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-10-17" data-count="0"/>
+      </g>
+      <g class="week" transform="translate(546 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-10-18" data-count="12"/>
+        <rect class="day l4" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-10-19" data-count="47"/>
+        <rect class="day l4" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-10-20" data-count="68"/>
+        <rect class="day l2" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-10-21" data-count="17"/>
+        <rect class="day l3" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-10-22" data-count="42"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-10-23" data-count="22"/>
+        <rect class="day l2" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-10-24" data-count="18"/>
+      </g>
+      <g class="week" transform="translate(559 0)">
+        <rect class="day l2" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-10-25" data-count="19"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-10-26" data-count="9"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-10-27" data-count="11"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-10-28" data-count="9"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-10-29" data-count="12"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-10-30" data-count="26"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-10-31" data-count="3"/>
+      </g>
+      <g class="week" transform="translate(572 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-11-01" data-count="6"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-11-02" data-count="4"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-11-03" data-count="3"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-11-04" data-count="1"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-11-05" data-count="9"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-11-06" data-count="11"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-11-07" data-count="9"/>
+      </g>
+      <g class="week" transform="translate(585 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-11-08" data-count="11"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-11-09" data-count="4"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-11-10" data-count="5"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-11-11" data-count="3"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-11-12" data-count="8"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-11-13" data-count="9"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-11-14" data-count="5"/>
+      </g>
+      <g class="week" transform="translate(598 0)">
+        <rect class="day l2" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-11-15" data-count="17"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-11-16" data-count="5"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-11-17" data-count="5"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-11-18" data-count="5"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-11-19" data-count="6"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-11-20" data-count="18"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-11-21" data-count="7"/>
+      </g>
+      <g class="week" transform="translate(611 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-11-22" data-count="11"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-11-23" data-count="11"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-11-24" data-count="2"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-11-25" data-count="9"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-11-26" data-count="2"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-11-27" data-count="19"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-11-28" data-count="9"/>
+      </g>
+      <g class="week" transform="translate(624 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-11-29" data-count="10"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-11-30" data-count="2"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-12-01" data-count="5"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-12-02" data-count="4"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-12-03" data-count="3"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-12-04" data-count="15"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-12-05" data-count="10"/>
+      </g>
+      <g class="week" transform="translate(637 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-12-06" data-count="8"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-12-07" data-count="7"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-12-08" data-count="3"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-12-09" data-count="6"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-12-10" data-count="13"/>
+        <rect class="day l2" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-12-11" data-count="18"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-12-12" data-count="8"/>
+      </g>
+      <g class="week" transform="translate(650 0)">
+        <rect class="day l1" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-12-13" data-count="6"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-12-14" data-count="1"/>
+        <rect class="day l1" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-12-15" data-count="2"/>
+        <rect class="day l1" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-12-16" data-count="6"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-12-17" data-count="11"/>
+        <rect class="day l1" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-12-18" data-count="8"/>
+        <rect class="day l1" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-12-19" data-count="6"/>
+      </g>
+      <g class="week" transform="translate(663 0)">
+        <rect class="day l2" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-12-20" data-count="26"/>
+        <rect class="day l4" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-12-21" data-count="53"/>
+        <rect class="day l4" x=".5" y="26.5" width="9" height="9" rx="1.5" data-date="2026-12-22" data-count="57"/>
+        <rect class="day l4" x=".5" y="39.5" width="9" height="9" rx="1.5" data-date="2026-12-23" data-count="46"/>
+        <rect class="day l1" x=".5" y="52.5" width="9" height="9" rx="1.5" data-date="2026-12-24" data-count="2"/>
+        <rect class="day l0" x=".5" y="65.5" width="9" height="9" rx="1.5" data-date="2026-12-25" data-count="0"/>
+        <rect class="day l0" x=".5" y="78.5" width="9" height="9" rx="1.5" data-date="2026-12-26" data-count="0"/>
+      </g>
+      <g class="week" transform="translate(676 0)">
+        <rect class="day l0" x=".5" y="0.5" width="9" height="9" rx="1.5" data-date="2026-12-27" data-count="0"/>
+        <rect class="day l1" x=".5" y="13.5" width="9" height="9" rx="1.5" data-date="2026-12-28" data-count="14"/>
+      </g>
+    </g>
+    <text class="muted" x="53" y="612">Learn how we count contributions</text>
+    <g id="legend">
+      <text class="end muted" x="614" y="612">Less</text>
+      <rect class="l0" x="618.5" y="603.5" width="9" height="9" rx="1.5"/>
+      <rect class="l1" x="632.5" y="603.5" width="9" height="9" rx="1.5"/>
+      <rect class="l2" x="646.5" y="603.5" width="9" height="9" rx="1.5"/>
+      <rect class="l3" x="660.5" y="603.5" width="9" height="9" rx="1.5"/>
+      <rect class="l4" x="674.5" y="603.5" width="9" height="9" rx="1.5"/>
+      <text class="muted" x="688" y="612">More</text>
+    </g>
+  </g>
+
+  <!-- Activity overview -->
+  <g id="activity-overview">
+    <g id="org-subsurface" class="org" transform="translate(29 646)">
+      <rect class="box" x=".5" y=".5" width="114" height="30" rx="5.5"/>
+      <image x="5" y="6" width="20" height="20" clip-path="url(#avatar-clip)" href="data:image/png;base64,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"/>
+      <rect class="ring" x="4.5" y="5.5" width="21" height="21" rx="6.5"/>
+      <text class="m fg" x="32" y="19">@subsurface</text>
+    </g>
+    <text class="t14 fg" x="29" y="709">Activity overview</text>
+    <use class="icon muted" href="#icon-repo" x="29" y="734" width="16" height="16"/>
+    <text class="t14 fg" x="53" y="746">Contributed to <tspan class="b link">torvalds/linux</tspan>,</text>
+    <text class="t14 fg" x="53" y="767"><tspan class="b link">torvalds/GuitarPedal</tspan>, <tspan class="b link">torvalds/uemacs</tspan></text>
+    <text class="t14 fg" x="53" y="788">and 6 other repositories</text>
+    <path class="rule" d="M385.5 693v235"/>
+    <g id="activity-graph" transform="translate(580 819)">
+      <path class="blob" d="M0 0H-82.4"/>
+      <path class="axis" d="M-86.4 0H86.4"/>
+      <path class="axis" d="M0-86.4V86.4"/>
+      <circle class="point" cx="-84.4" cy="0" r="3"/>
+      <text class="mid muted" x="0" y="-95.6">Code review</text>
+      <text class="muted" x="96.2" y="5">Issues</text>
+      <text class="mid muted" x="0" y="105.2">Pull requests</text>
+      <text class="mid muted" x="-123.8" y="-1">100%</text>
+      <text class="mid muted" x="-123.8" y="16">Commits</text>
+    </g>
+  </g>
+
+  <!-- Contribution activity -->
+  <g id="contribution-activity">
+    <text class="h2 fg" x="12" y="995">Contribution activity</text>
+    <text class="b fg" x="20" y="1034">December <tspan class="muted">2026</tspan></text>
+    <path class="rule" d="M128 1030.5h631"/>
+    <g id="activity-commits" class="timeline-item">
+      <path class="timeline" d="M28 1047h2v88h-2z"/>
+      <circle class="badge" cx="29" cy="1079" r="15"/>
+      <use class="icon muted" href="#icon-repo-push" x="21" y="1071" width="16" height="16"/>
+      <text class="h2 fg" x="53" y="1084">Created 338 commits in 1 repository</text>
+      <use class="icon muted" href="#icon-fold" x="743" y="1073" width="16" height="16"/>
+      <text class="t14 link u" x="53" y="1111">torvalds/linux</text>
+      <text class="muted u" x="151" y="1111">338 commits</text>
+      <rect class="bar" x="582.3" y="1101" width="176.4" height="8" rx="4"/>
+    </g>
+  </g>
+
+  <!-- Year list -->
+  <g id="years">
+    <g id="year-2026" class="year selected" transform="translate(791 437)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2026</text></g>
+    <g id="year-2025" class="year" transform="translate(791 479)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2025</text></g>
+    <g id="year-2024" class="year" transform="translate(791 521)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2024</text></g>
+    <g id="year-2023" class="year" transform="translate(791 563)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2023</text></g>
+    <g id="year-2022" class="year" transform="translate(791 605)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2022</text></g>
+    <g id="year-2021" class="year" transform="translate(791 647)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2021</text></g>
+    <g id="year-2020" class="year" transform="translate(791 689)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2020</text></g>
+    <g id="year-2019" class="year" transform="translate(791 731)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2019</text></g>
+    <g id="year-2018" class="year" transform="translate(791 773)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2018</text></g>
+    <g id="year-2017" class="year" transform="translate(791 815)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2017</text></g>
+    <g id="year-2016" class="year" transform="translate(791 857)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2016</text></g>
+    <g id="year-2015" class="year" transform="translate(791 899)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2015</text></g>
+    <g id="year-2014" class="year" transform="translate(791 941)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2014</text></g>
+    <g id="year-2013" class="year" transform="translate(791 983)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2013</text></g>
+    <g id="year-2012" class="year" transform="translate(791 1025)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2012</text></g>
+    <g id="year-2011" class="year" transform="translate(791 1067)"><rect width="117" height="34" rx="6"/><text x="15.7" y="21">2011</text></g>
+  </g>
+
+  <!-- Show more activity -->
+  <g id="show-more" class="button">
+    <rect class="box" x="12.5" y="1158.5" width="746" height="37" rx="5.5"/>
+    <text class="b mid link" x="385.3" y="1181">Show more activity</text>
+  </g>
+</svg>
